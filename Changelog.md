@@ -1,0 +1,1 @@
+Please use v1.1.6 as LTS. Any prior version is legacy.
